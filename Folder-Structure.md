@@ -23,5 +23,6 @@
 *  node_modules
 *  package.json
 *  package-lock.json
+*  README.md
 
 *  server.js
