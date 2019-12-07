@@ -2,7 +2,7 @@
 
 ### Collaborators:
 
-* Ayisha Sadana
+* Aiysha Sadana
 * Alan Leverenz
 * Ariel Quinones
 * John Harper
