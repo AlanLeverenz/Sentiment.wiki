@@ -1,5 +1,3 @@
-# Welcome to the Final-Project "Sentiment" wiki! 
-
 ## Project requirements:
 
 ### Expectations:
