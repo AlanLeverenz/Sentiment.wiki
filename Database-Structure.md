@@ -1,8 +1,10 @@
-# Database
+## Database Structure
 
-DATABASE APP: MongDB / MySQL
+### Program 
+MongDB / MySQL
 
-DATABASE NAME: sentiment
+### Database Name: 
+sentiment
 
-COLLECTIONS/TABLES: 
+### Collections/Tables
 
