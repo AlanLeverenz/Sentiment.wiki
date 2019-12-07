@@ -1,0 +1,8 @@
+# Database
+
+DATABASE APP: MongDB / MySQL
+
+DATABASE NAME: sentiment
+
+COLLECTIONS/TABLES: 
+
